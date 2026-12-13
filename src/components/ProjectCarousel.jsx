@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import ProjectCard from "./ProjectCard";
 
-const VISIBLE = 3;                     // cards shown on each side of the centre card
-const MIN_SLOTS = 2 * VISIBLE + 3;     // rows with few projects repeat them until the arc is full
-const INTERVAL = 3600;                 // ms between automatic slides
+const VISIBLE = 3; // cards shown on each side of the centre card
+const MIN_SLOTS = 2 * VISIBLE + 3; // rows with few projects repeat them until the arc is full
+const INTERVAL = 3600; // ms between automatic slides
 
 const reducedMotion =
   typeof window !== "undefined" &&
@@ -22,7 +22,7 @@ function place(offset, spread) {
     zIndex: 100 - step,
     opacity: abs > VISIBLE ? 0 : 1,
     pointerEvents: abs > VISIBLE ? "none" : "auto",
-    "--veil": Math.min(step * 0.14, 0.5)
+    "--veil": Math.min(step * 0.14, 0.5),
   };
 }
 
@@ -42,7 +42,10 @@ function ProjectCarousel({ category, number, items }) {
   const [active, setActive] = useState(0);
   const [spread, setSpread] = useState(1);
 
-  const go = useCallback((step) => setActive((a) => (a + step + total) % total), [total]);
+  const go = useCallback(
+    (step) => setActive((a) => (a + step + total) % total),
+    [total],
+  );
 
   useEffect(() => {
     const el = stage.current;
@@ -111,13 +114,25 @@ function ProjectCarousel({ category, number, items }) {
         aria-roledescription="carousel"
         aria-label={`${category.title} projects`}
         onKeyDown={onKeyDown}
-        onMouseEnter={() => { hold.current.hover = true; }}
-        onMouseLeave={() => { hold.current.hover = false; }}
-        onFocus={() => { hold.current.focus = true; }}
-        onBlur={() => { hold.current.focus = false; }}
-        onPointerDown={(e) => { drag.current = e.clientX; }}
+        onMouseEnter={() => {
+          hold.current.hover = true;
+        }}
+        onMouseLeave={() => {
+          hold.current.hover = false;
+        }}
+        onFocus={() => {
+          hold.current.focus = true;
+        }}
+        onBlur={() => {
+          hold.current.focus = false;
+        }}
+        onPointerDown={(e) => {
+          drag.current = e.clientX;
+        }}
         onPointerUp={onPointerUp}
-        onPointerCancel={() => { drag.current = null; }}
+        onPointerCancel={() => {
+          drag.current = null;
+        }}
       >
         {slides.map((project, index) => {
           const offset = offsetOf(index);
@@ -142,11 +157,25 @@ function ProjectCarousel({ category, number, items }) {
 
         {!single && (
           <>
-            <button type="button" className="nav-arrow prev" onClick={() => go(-1)} aria-label={`Previous ${category.title} project`}>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+            <button
+              type="button"
+              className="nav-arrow prev"
+              onClick={() => go(-1)}
+              aria-label={`Previous ${category.title} project`}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 5l-7 7 7 7" />
+              </svg>
             </button>
-            <button type="button" className="nav-arrow next" onClick={() => go(1)} aria-label={`Next ${category.title} project`}>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            <button
+              type="button"
+              className="nav-arrow next"
+              onClick={() => go(1)}
+              aria-label={`Next ${category.title} project`}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 5l7 7-7 7" />
+              </svg>
             </button>
           </>
         )}

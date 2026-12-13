@@ -1,30 +1,28 @@
 import { useEffect, useState } from "react";
 import { profile } from "../data/projects";
+import SkillsOrbit from "./SkillsOrbit.jsx";
 
 const phrases = [
-  "SuperAnzeigen Marketplace.",
-  "HTML CSS & JavaScript.",
-  "Full Stack Dev.",
-  "Web-App Developer.",
+  "Full-Stack Developer.",
+  "HR Dashboards & Web Apps.",
   "Java & Spring Boot.",
   "React & TypeScript.",
+  "SoftOutlet HR Dashboard.",
+  "From Database to Interface.",
 ];
 
 const reducedMotion =
   typeof window !== "undefined" &&
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Types a phrase, holds it, deletes it, then moves on to the next one.
 function useTypewriter(list) {
   const [step, setStep] = useState({ word: 0, length: 0, deleting: false });
-
   useEffect(() => {
     if (reducedMotion) return undefined;
     const current = list[step.word];
     let delay = step.deleting ? 35 : 85;
     if (!step.deleting && step.length === current.length) delay = 1700;
     if (step.deleting && step.length === 0) delay = 350;
-
     const timer = setTimeout(() => {
       setStep((s) => {
         const text = list[s.word];
@@ -38,21 +36,18 @@ function useTypewriter(list) {
           : { word: (s.word + 1) % list.length, length: 0, deleting: false };
       });
     }, delay);
-
     return () => clearTimeout(timer);
   }, [step, list]);
-
   return reducedMotion ? list[0] : list[step.word].slice(0, step.length);
 }
 
 function Hero() {
   const typed = useTypewriter(phrases);
-
   return (
     <section className="hero container" id="home">
       <div className="hero-copy">
         <h1>
-          Problem Solver.
+          FULL-STACK DEVELOPER.
           <span className="typed-line">
             <span className="sr">From Metzingen.</span>
             <span aria-hidden="true">{typed}</span>
@@ -61,11 +56,10 @@ function Hero() {
         </h1>
         <p className="lead">
           I am a Fachinformatiker für Anwendungsentwicklung. I build web
-          applications with Java, Spring Boot, React and JavaScript, from the
-          database to the interface.
+          applications with Java, Spring Boot, React and JavaScript, database to
+          interface.
         </p>
 
-        {/*  bring it new for superAnzeigen */}
         <div className="hero-actions">
           <a
             href="https://www.superanzeigen.de/"
@@ -73,7 +67,7 @@ function Hero() {
             rel="noreferrer"
             className="btn primary"
           >
-            🚀 Live Demo: SuperAnzeigen
+            🚀 Live: SuperAnzeigen
           </a>
           <a href="#projects" className="btn ghost">
             View projects
@@ -88,97 +82,70 @@ function Hero() {
           </a>
         </div>
 
-        {/* FEATURED PROJECT - HR sees this immediately */}
-        <a
-          href="https://www.superanzeigen.de/"
-          target="_blank"
-          rel="noreferrer"
-          className="featured-banner"
-          style={{
-            display: "block",
-            marginTop: "22px",
-            padding: "16px 18px",
-            borderRadius: "14px",
-            background: "#0f172a",
-            color: "white",
-            textDecoration: "none",
-            border: "1px solid #334155",
-          }}
-        >
-          <span
-            style={{
-              fontSize: "12px",
-              letterSpacing: "1.5px",
-              color: "#facc15",
-              fontWeight: "700",
-            }}
+        <div className="hero-bottom-row">
+          <a
+            href="https://www.superanzeigen.de/"
+            target="_blank"
+            rel="noreferrer"
+            className="featured-banner"
           >
-            ⭐ FEATURED PROJECT
-          </span>
-          <span
-            style={{
-              display: "block",
-              fontSize: "20px",
-              fontWeight: "800",
-              marginTop: "4px",
-            }}
-          >
-            SuperAnzeigen - Full-Stack Marketplace
-          </span>
-          <span
-            style={{
-              display: "block",
-              fontSize: "14px",
-              opacity: "0.85",
-              marginTop: "4px",
-              lineHeight: "1.5",
-            }}
-          >
-            Like Kleinanzeigen: Create ads, search & filter, upload photos,
-            login, favorites. React + Supabase + PostgreSQL.
-          </span>
-          <span
-            style={{
-              display: "block",
-              marginTop: "10px",
-              fontWeight: "700",
-              color: "#93c5fd",
-            }}
-          >
-            View Live Demo → superanzeigen.de
-          </span>
-        </a>
-
-        {/* ************************* */}
-
-        {/* <div className="hero-actions">
-          <a href="#projects" className="btn primary">View projects</a>
-          <a href={profile.github} target="_blank" rel="noreferrer" className="btn ghost">
-            GitHub profile
+            <span className="featured-label">⭐ FEATURED PROJECT</span>
+            <span className="featured-title">
+              SuperAnzeigen - Full-Stack Marketplace
+            </span>
+            <span className="featured-desc">
+              Like famous anzeigen: Create ads, search & filter, upload photos,
+              login, favorites. React + Supabase + PostgreSQL.
+            </span>
+            <span className="featured-link">
+              View Live Demo → superanzeigen.de
+            </span>
           </a>
-        </div> */}
+        </div>
       </div>
 
-      <aside className="hero-status" aria-label="Availability">
+      <aside className="hero-status" aria-label=" ability">
         <p className="status-title">
-          <span className="status-dot" />
-          Open to new roles
+          <span className="status-dot" /> Open to new roles
         </p>
         <dl>
           <div>
             <dt>Focus</dt>
-            <dd>Full-stack and front-end development</dd>
+            <dd> Web Apps & Business Tools</dd>
           </div>
           <div>
             <dt>Main stack</dt>
             <dd>Java, Spring Boot, React, JavaScript</dd>
           </div>
-          <div>
-            <dt>Location</dt>
-            <dd>Metzingen, Germany</dd>
-          </div>
         </dl>
+        <div className="hero-bottom-row">
+          <a
+            href="https://frontend-three-theta-21.vercel.app"
+            target="_blank"
+            rel="noreferrer"
+            className="featured-banner"
+          >
+            <span className="featured-label">⭐ FEATURED PROJECT</span>
+            <span className="featured-title">SoftOutlet – Full-Stack</span>
+            <span className="featured-desc">
+              Employee management: Dashboard, search, filter, departments,
+              status & CSV export. React + Spring Boot + MySQL
+            </span>
+            <a
+              href="https://frontend-three-theta-21.vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              className="btn primary"
+            >
+              🚀 Live: SoftOutlet
+            </a>
+          </a>
+        </div>
       </aside>
+
+      <div className="orbit-right">
+        <SkillsOrbit />
+      </div>
     </section>
   );
 }

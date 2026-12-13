@@ -1,167 +1,149 @@
-# Muhammad Nabi – Portfolio
+# Muhammad Nabi — Portfolio
 
-**Application developer (Fachinformatiker für Anwendungsentwicklung) from Metzingen, Germany.**
-I build web applications with Java, Spring Boot, React and JavaScript, from the database to the user interface.
+### Application Developer (Fachinformatiker für Anwendungsentwicklung) | Metzingen, Germany
 
-- **Live portfolio:** https://muhmmad-nabi-dev-wkl5.vercel.app/
-- **GitHub:** https://github.com/MuhammadNabi-88
-- **Email:** muhmdnabi.dev@yahoo.com
+I build web applications with **Java, Spring Boot, React and JavaScript** — from the database to the user interface.
+
+> **Problem Solver. Builder of real, working web apps.**
 
 ---
 
-## For recruiters: the 30-second version
+### 🔗 Links
 
 | | |
 |---|---|
-| **Role** | Full-stack and front-end developer, open to suitable IT roles |
-| **Training** | Fachinformatiker für Anwendungsentwicklung (application development), 2021 to 2023 |
-| **Practical experience** | 6-month internship in application development (React, TypeScript, REST APIs) |
-| **Strongest areas** | Java and Spring Boot back-ends, React and JavaScript front-ends, REST API integration, SQL databases |
+| **🌐 Live Portfolio** | https://muhammadnabi.de |
+| **💻 GitHub** | https://github.com/MuhammadNabi-88 |
+| **📧 Email** | muhmdnabi.dev@yahoo.com |
+| **📍 Location** |Baden-Württemberg, Germany |
+| **✅ Status** | Open to new roles |
+
+---
+
+## 👀 Preview
+
+![Portfolio Homepage](./images/portfolio-home.png)
+
+> Homepage — Clean, modern design. Direct focus on projects, skills and experience.
+
+---
+
+## 👨‍💻 About Me
+
+I am a trained **Fachinformatiker für Anwendungsentwicklung (2021 - 2023)** from Metzingen, Germany.
+
+I don't just learn technologies — I build complete applications with them:
+Frontend, Backend, Database, Login, Search, Uploads and Deployment.
+
+**My way of working:**
+1. Understand the problem
+2. Build a clean, simple solution
+3. Test it with real users
+4. Improve it step by step
+
+---
+
+## ⚡ For Recruiters — The 30-Second Version
+
+| | |
+|---|---|
+| **Role** | Full-stack & Front-end Developer, open to suitable IT roles |
+| **Training** | Fachinformatiker für Anwendungsentwicklung, 2021 to 2023 |
+| **Practical Experience** | 6-month internship in application development (React, TypeScript, REST APIs) |
+| **Strongest Areas** | Java & Spring Boot Back-ends, React & JavaScript Front-ends, REST API Integration, SQL Databases |
 | **Based in** | Metzingen (Baden-Württemberg), Germany |
 
-**Where to look first:** the *Selected projects* section of the live site. Every project has its source code on GitHub, and most have a live demo you can click through. A good starting point is **Worksnetz** (Java, Spring Boot, Spring Security) for back-end skills and **WeatherPro** (React, external API) for front-end skills.
+**Where to look first:** The *Selected Projects* section of the live site. Every project has a live demo and source code.
 
 ---
 
-## Selected projects
+## 🛠️ Tech Stack
 
-The projects are grouped by technology, in five sections.
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-### 01 Java Development (Java, Spring Boot)
+### Backend
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-000000?style=flat&logo=postman&logoColor=white)
 
-| Project | What it is | Main technologies | Demo |
-|---|---|---|---|
-| **Moneta – Expense Manager** | Full-stack expense tracker. A Spring Boot REST API stores income and expenses and calculates monthly statistics. A responsive dashboard shows balance, spending by category and a six-month trend. | Java 21, Spring Boot, REST API, JPA, PostgreSQL, Docker | Coming soon |
-| **Worksnetz – Job Board** | Job and freelance network with user registration, login, job search and applications. | Spring Boot, Spring Security, JPA, Thymeleaf | [Open](https://worksnetz.onrender.com/) |
-| **Expense Manager – Desktop** | Desktop application for tracking expenses, written with an object-oriented design, file handling and financial calculations. | Java, Swing, OOP | – |
-
-### 02 JavaScript Applications
-
-| Project | What it is | Main technologies | Demo |
-|---|---|---|---|
-| **Finance Tracker Dashboard** | Personal finance dashboard with income, expenses, charts and statistics. | HTML, CSS, JavaScript, Chart.js | [Open](https://muhammadnabi-88.github.io/Finora-Finance-Tracker/) |
-| **WeatherPro** | Weather app with city search, live conditions, an hourly chart and a 7-day forecast from the Open-Meteo API. | React, Vite, Open-Meteo API | [Open](https://weatherpro-react-rho.vercel.app/) |
-| **FlyMetzingen – Flight Booking** | Flight search and booking flow that generates a PDF ticket. | JavaScript, Amadeus API, jsPDF | [Open](https://muhammadnabi-88.github.io/-FlyMetzingen-/) |
-
-### 03 React & TypeScript
-
-WeatherPro and this portfolio website are both built with React.
-
-### 04 Web Development (HTML, CSS, JavaScript)
-
-| Project | What it is | Main technologies | Demo |
-|---|---|---|---|
-| **Portfolio Website** | This site. | React, Vite, CSS3 | [Open](https://web-app-entwickler.vercel.app/) |
-| **Business Website – Metzingen** | Responsive business website with a contact form and search engine optimisation. | HTML5, CSS3, JavaScript, SEO | [Open](https://muhammadnabi-88.github.io/metzingen-business-solutions/) |
-
-### 05 PHP & Database Systems (PHP, MySQL)
-
-| Project | What it is | Main technologies | Demo |
-|---|---|---|---|
-| **Maison & Co. – Shop System** | Online shop with product management, shopping cart, user login and an admin panel (CRUD and authentication). | PHP, MySQL, JavaScript | [Open](https://maison-co-shop.freehosting.dev/) |
-
-> Some demos run on free hosting. If a demo has been idle, the first load can take up to a minute.
+### Database & Tools
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ---
 
-## Technical skills
+## ⭐ Featured Project
 
-| Area | Technologies |
-|---|---|
-| Front-end | React, JavaScript, TypeScript, HTML5, CSS3 |
-| Styling | Tailwind CSS, responsive design |
-| Back-end | Java, Spring Boot, Python, PHP |
-| Databases | MySQL, PostgreSQL, JPA / Hibernate |
-| APIs | REST APIs, API integration |
-| Tools | Git, GitHub, Docker, Maven, IntelliJ IDEA |
+### SuperAnzeigen — Full-Stack Marketplace
+![SuperAnzeigen](./images/superanzeigen.png)
 
-## Experience and education
+**Like Bekkante anzeigen, built from scratch.**
 
-| Period | Role | Where | What I did |
-|---|---|---|---|
-| 03/2023 – 08/2023 | Internship, application development | enisyst GmbH, Reutlingen | React and TypeScript front-end work, UI implementation, REST API integration |
-| 09/2021 – 08/2023 | Fachinformatiker für Anwendungsentwicklung | GFN GmbH, Stuttgart | Training in software development, databases and web technologies |
+A complete marketplace where users can:
+- ✅ Create ads with photos
+- ✅ Search & Filter ads
+- ✅ Login / Register
+- ✅ Save Favorites
+- ✅ Upload Photos
 
----
+**Tech:** React + Supabase + PostgreSQL
 
-## About this website
-
-The portfolio is a single-page site built with **React 19** and **Vite**. It has no back-end and no tracking.
-
-### What it contains
-
-1. **Hero:** introduction with a self-typing line of roles.
-2. **Selected projects:** five numbered technology rows. Each row is a 3D carousel with the active project in the centre. It advances on its own, loops without an end, pauses on hover, and can be controlled with arrows, swipe or the keyboard arrow keys. It fills itself automatically, however many projects a row contains. Every card shows a preview of the project and clear **Live demo** and **GitHub** buttons.
-3. **About me:** background and working style.
-4. **Technical expertise:** skills grouped by area.
-5. **Professional experience:** internship and training as a timeline.
-6. **Contact:** email, GitHub and LinkedIn.
-
-### Design decisions
-
-- Off-white background, deep navy text and electric-blue accents. Each technology row has its own accent colour.
-- Fonts: Sora for headings, DM Sans for text.
-- Responsive layout for desktop, tablet and mobile.
-- Accessibility: visible keyboard focus, text alternatives for images, repeated carousel copies hidden from screen readers and the Tab key, and no animation for visitors who have *reduce motion* turned on.
-
-### Project preview images
-
-Each card shows a live screenshot of the demo site, loaded from the free WordPress mshots service (Worksnetz uses its own screenshot in `public/projects/`). Projects without a demo show a generated sketch instead. Own images can replace both (see *Edit the content* below).
+**🔗 Live Demo:** https://superanzeigen.de
 
 ---
 
-## Run it locally
+## 📁 Selected Projects
 
-You need [Node.js](https://nodejs.org/) 20 or newer.
+### 1. SuperAnzeigen — Marketplace
+Full-stack marketplace with auth, image upload, search & favorites.
+![Project 1](./images/project-1.png)
+**Stack:** React, Supabase, PostgreSQL | **[Live Demo →](https://superanzeigen.de)**
 
-```bash
-npm install        # install dependencies
-npm run dev        # development server at http://localhost:5173
-npm run build      # production build into /dist
-npm run preview    # preview the production build
-npm run deploy     # publish /dist to GitHub Pages (gh-pages)
-```
+### 2. Portfolio Website
+Modern, fast, responsive portfolio with dark design, project showcase and contact.
+![Project 2](./images/project-2.png)
+**Stack:** React, TypeScript, JavaScript | **[Live Demo →](https://muhammadnabi.de)**
+**Stack:** React, TypeScript, JavaScript | **[Live Demo →](https://muhmmad-nabi-dev-wkl5.vercel.app/)**
 
-If `npm install` reports a JSON error, delete an empty `package-lock.json` and run the command again.
-
-The site can also be deployed to Vercel or Netlify. Use `npm run build` as the build command and `dist` as the output folder.
-
-## Project structure
-
-```
-src/
-  data/projects.js          all content: profile, sections, projects
-  components/
-    Navbar.jsx              top navigation
-    Hero.jsx                introduction and typing effect
-    Projects.jsx            the five project sections
-    ProjectCarousel.jsx     one auto-sliding row
-    ProjectCard.jsx         one project card
-    ProjectPreview.jsx      screenshot or generated preview
-    About.jsx, Skills.jsx, Experience.jsx, Contact.jsx
-  App.jsx                   page layout
-  App.css, index.css        styles and design tokens
-public/
-  favicon.svg
-```
-
-## Edit the content
-
-Everything is in `src/data/projects.js`, so no component code needs to change.
-
-- **Profile:** email, GitHub and LinkedIn. The LinkedIn link appears as soon as `linkedin` is filled in.
-- **Add a project:** add an entry to `projects` and list one or more section ids in its `categories`.
-- **Add a section:** add an entry to `categories` with a title, accent colour and tint.
-- **Own preview image:** save a PNG or JPG in `public/projects/` and set `image: "/projects/name.png"` on the project.
-- **Demo not ready yet:** set `demo: "#"` and the card shows "Demo coming soon".
+### 3. Java / Spring Boot Web App
+Backend-focused web application with REST APIs, database and clean architecture.
+![Project 3](./images/project-3.png)  | **[Live Demo →](https://worksnetz.onrender.com/)**
+**Stack:** Java, Spring Boot, SQL | **[Source Code →](https://github.com/MuhammadNabi-88)**
 
 ---
 
-## Contact
+## 💼 Experience
 
-I am open to suitable IT roles in application development. The quickest way to reach me is email.
+**6-Month Internship — Application Development**
+- Built features with React, TypeScript and REST APIs
+- Worked on real frontend + backend tasks
+- Learned clean code, teamwork and agile working
 
-- Email: muhmdnabi.dev@yahoo.com
-- GitHub: https://github.com/MuhammadNabi-88
+**Training — Fachinformatiker für Anwendungsentwicklung (2021 - 2023)**
+- Java, Databases, Web Development, Software Engineering
+- Project work: From idea to finished application
 
-© Muhammad Nabi
+---
+
+## 📫 Contact
+
+I'm open to **Junior / Full-stack / Frontend roles** in Germany — remote or around Stuttgart / Metzingen.
+
+- **Portfolio:** https://muhammadnabi.de/
+- **GitHub:** https://github.com/MuhammadNabi-88
+- **Email:** muhmdnabi.dev@yahoo.com
+
+> If you like my work, let's talk — **Let's Talk →** on my portfolio!
+
+---
+
+<p align="center">Made with ❤️ by Muhammad Nabi —, Germany</p>

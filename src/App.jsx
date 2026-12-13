@@ -5,7 +5,6 @@ import About from "./components/About";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
-
 import "./App.css";
 
 function App() {
@@ -25,3 +24,4 @@ function App() {
 }
 
 export default App;
+
