@@ -98,7 +98,7 @@ function Hero() {
               login, favorites. React + Supabase + PostgreSQL.
             </span>
             <span className="featured-link">
-              View Live Demo → superanzeigen.de
+              View Live: SuperAnzeigen → superanzeigen.de
             </span>
           </a>
         </div>

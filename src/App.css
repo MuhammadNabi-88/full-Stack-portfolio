@@ -1560,145 +1560,202 @@ body::before {
 }
 
 /* --- ORBIT COMPACT - same size + hover --- */
-/* .orbit-compact {
-  flex: 1;
-  height: 180px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  perspective: 900px;
-  overflow: hidden;
-} */
- /* NEW - moved to right, as in your drawing */
-.orbit-right {
-  display: flex;
-  justify-content: flex-end; /* pushes orbit to the right */
-  margin-top: 10px;
-  margin-bottom: -10px;
-}
-
-.orbit-compact {
-  width: 420px; /* same width as status card */
-  height: 150px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  perspective: 990px;
-  overflow: hidden;
-}
-.orbit-ring-small {
-  position: relative;
-  width: 100px;
-  height: 100px;
-  transform-style: preserve-3d;
-  animation: orbit-spin 20s linear infinite;
-}
-.orbit-compact:hover .orbit-ring-small {
-  animation-play-state: paused;
-}
-.orbit-item-small {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 110px;
-  height: 42px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transform: rotateY(calc(var(--i) * (360deg / var(--total)))) translateZ(230px)
-    translate(-50%, -50%);
-  border-radius: 999px;
-  background: #0f172a;
-  border: 1px solid rgba(167, 139, 250, 0.35);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  white-space: nowrap;
-  transition:
-    background 0.2s ease,
-    box-shadow 0.2s ease,
-    scale 0.2s ease;
-}
-.orbit-item-small:hover {
-  background: #7c3aed;
-  border-color: #a78bfa;
-  box-shadow: 0 0 25px rgba(167, 139, 250, 0.6);
-  scale: 1.15;
-  z-index: 10;
-}
-@keyframes orbit-spin {
-  from {
-    transform: rotateY(0deg);
-  }
-  to {
-    transform: rotateY(360deg);
-  }
-}
-
 @media (max-width: 768px) {
-  .hero-bottom-row {
-    flex-direction: column;
+  .skills-marquee {
+    transform: none !important;
   }
+
+  /* NEW - moved to right, as in your drawing */
+  .orbit-right {
+    display: flex;
+    justify-content: flex-end; /* pushes orbit to the right */
+    margin-top: 10px;
+    margin-bottom: -10px;
+  }
+
   .orbit-compact {
-    width: 100%;
-    height: 160px;
+    width: 420px; /* same width as status card */
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 990px;
+    overflow: hidden;
+  }
+  .orbit-ring-small {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    transform-style: preserve-3d;
+    animation: orbit-spin 20s linear infinite;
+  }
+  .orbit-compact:hover .orbit-ring-small {
+    animation-play-state: paused;
   }
   .orbit-item-small {
-    width: 95px;
-    height: 38px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 110px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     transform: rotateY(calc(var(--i) * (360deg / var(--total))))
-      translateZ(160px) translate(-50%, -50%);
+      translateZ(230px) translate(-50%, -50%);
+    border-radius: 999px;
+    background: #0f172a;
+    border: 1px solid rgba(167, 139, 250, 0.35);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition:
+      background 0.2s ease,
+      box-shadow 0.2s ease,
+      scale 0.2s ease;
   }
-}
-/* NEW - responsive, orbit goes full width under card */
-/* ***************** */
-/* === ORBIT - FINAL FIX, CSS ONLY === */
-.hero {
-  position: relative !important;
-  padding-bottom: 20px !important;
-}
+  .orbit-item-small:hover {
+    background: #7c3aed;
+    border-color: #a78bfa;
+    box-shadow: 0 0 25px rgba(167, 139, 250, 0.6);
+    scale: 1.15;
+    z-index: 10;
+  }
+  @keyframes orbit-spin {
+    from {
+      transform: rotateY(0deg);
+    }
+    to {
+      transform: rotateY(360deg);
+    }
+  }
 
-/* Take orbit OUT of the left flex row, put it right, under LOCATION card */
-.hero .orbit-compact {
-  position: absolute !important;
-  top: 30px !important;
-  right: 0 !important;
-  left: auto !important;
-  width: 360px !important;
-  height: 180px !important;
-  margin: 0 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  perspective: 800px !important;
-  overflow: hidden !important;
-  z-index: 2 !important;
-}
+  @media (max-width: 768px) {
+    .hero-bottom-row {
+      flex-direction: column;
+    }
+    .orbit-compact {
+      width: 100%;
+      height: 160px;
+    }
+    .orbit-item-small {
+      width: 95px;
+      height: 38px;
+      transform: rotateY(calc(var(--i) * (360deg / var(--total))))
+        translateZ(160px) translate(-50%, -50%);
+    }
+  }
+  /* NEW - responsive, orbit goes full width under card */
 
-/* Featured card takes full left width now */
-.hero-bottom-row {
-  display: block !important;
-}
+  /* --- FIX ROTATION / REVOLUTION ON MOBILE --- */
+  @media (max-width: 768px) {
+    /* Stop all rotation and 3D tilt on mobile */
+    .skills-marquee,
+    .marquee,
+    .revolution,
+    .revolution-row,
+    .skills-row,
+    .tech-pills,
+    .pill,
+    .skill-pill,
+    .tech-badge {
+      transform: none !important;
+      rotate: 0deg !important;
+      perspective: none !important;
+    }
 
-.hero-bottom-row .featured-banner {
-  max-width: 600px !important;
-}
+    /* Make the pills wrap nicely instead of one long rotated line */
+    .skills-marquee,
+    .marquee-track,
+    .marquee-inner,
+    .skills-row,
+    .tech-pills {
+      animation: none !important;
+      overflow: visible !important;
+      display: flex !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      gap: 10px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+    }
 
-/* Smaller circle = no overlap */
-.hero .orbit-ring-small { width: 60px !important; height: 60px !important; }
-.hero .orbit-item-small {
-  width: 75px !important;
-  height: 35px !important;
-  font-size: 12px !important;
-  transform: rotateY(calc(var(--i) * (360deg / var(--total)))) translateZ(190px) translate(-50%, -50%) !important;
-}
+    .pill,
+    .skill-pill,
+    .tech-badge {
+      font-size: 14px !important;
+      padding: 8px 14px !important;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  }
+  /* ***************** */
+  /* === ORBIT - FINAL FIX, CSS ONLY === */
+  .hero {
+    position: relative !important;
+    padding-bottom: 20px !important;
+  }
 
-/* Mobile - back to normal flow, under everything */
-@media (max-width: 960px) {
-  .hero { padding-bottom: 24px !important; }
+  /* Take orbit OUT of the left flex row, put it right, under LOCATION card */
   .hero .orbit-compact {
-    position: static !important;
-    width: 100% !important;
-    margin-top: 16px !important;
+    position: absolute !important;
+    top: 30px !important;
+    right: 0 !important;
+    left: auto !important;
+    width: 360px !important;
+    height: 180px !important;
+    margin: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    perspective: 800px !important;
+    overflow: hidden !important;
+    z-index: 2 !important;
+  }
+
+  /* Featured card takes full left width now */
+  .hero-bottom-row {
+    display: block !important;
+  }
+
+  .hero-bottom-row .featured-banner {
+    max-width: 600px !important;
+  }
+
+  /* Smaller circle = no overlap */
+  .hero .orbit-ring-small {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .hero .orbit-item-small {
+    width: 75px !important;
+    height: 35px !important;
+    font-size: 12px !important;
+    transform: rotateY(calc(var(--i) * (360deg / var(--total))))
+      translateZ(190px) translate(-50%, -50%) !important;
+  }
+
+  /* Mobile - back to normal flow, under everything */
+  @media (max-width: 960px) {
+    .hero {
+      padding-bottom: 24px !important;
+    }
+    .hero .orbit-compact {
+      position: static !important;
+      width: 100% !important;
+      margin-top: 16px !important;
+    }
+    .hero .orbit-ring-small {
+      width: 100% !important;
+      height: 100% !important;
+    }
+    .hero .orbit-item-small {
+      width: 90px !important;
+      height: 38px !important;
+      font-size: 13px !important;
+      transform: rotateY(calc(var(--i) * (360deg / var(--total))))
+        translateZ(160px) translate(-50%, -50%) !important;
+    }
   }
 }

@@ -82,19 +82,20 @@ export const projects = [
     categories: ["java"],
     art: "list",
     image: "/projects/softoutlet.png",
-    description:
-    "Full-stack HR dashboard for employee management: dashboard with workforce overview, employees, departments & locations, search, filter, sort, status tracking, CSV export and dark mode. Works in demo mode and with real MySQL database.",
+    description: `Full-stack HR dashboard for employee management.
+      Workforce overview, employees, departments & locations.
+      Search, filter, sort, status tracking and CSV export.`,
     technologies: [
       "React",
-    "TypeScript",
-    "Vite",
-    "Spring Boot",
-    "Java",
-    "MySQL",
-    "REST API",
+      "TypeScript",
+      "Vite",
+      "Spring Boot",
+      "Java",
+      "MySQL",
+      "REST API",
     ],
     demo: "https://frontend-three-theta-21.vercel.app/",
-    github:"https://github.com/MuhammadNabi-88/softoutlet-hr",
+    github: "https://github.com/MuhammadNabi-88/softoutlet-hr",
   },
 
   {
